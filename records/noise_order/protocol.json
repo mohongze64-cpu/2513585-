@@ -1,0 +1,30 @@
+{
+  "scale": 4,
+  "jpeg_quality": 35,
+  "jpeg_subsampling": "4:2:0",
+  "seeds": [
+    8151,
+    8152
+  ],
+  "base_noise_rms": 6.0,
+  "weights_sha256": {
+    "ESRGAN": "65fece06e1ccb48853242aa972bdf00ad07a7dd8938d2dcbdf4221b59f6372ce",
+    "BSRGAN": "5d505a0766160921e0388d76e1ddf08cb114303990f9080432bf2b1c988b1c54",
+    "Real-ESRGAN": "4fa0d38905f75ac06eb49a7951b426670021be3018265fd191d2125df9d682f1"
+  },
+  "settings": [
+    "before",
+    "after_same",
+    "after_matched"
+  ],
+  "references": {
+    "astronaut": "skimage.data.astronaut crop [64,64,448,448]",
+    "cat": "skimage.data.chelsea crop [75,0,375,300]",
+    "others": "reference PNGs from the first experiment"
+  },
+  "quantization": "float bicubic per channel, clip and round once before JPEG",
+  "noise_summary": "across all RGB values before clipping, rounding and JPEG",
+  "metric_settings": "RGB 8-bit; crop 4 pixels; LPIPS AlexNet [-1,1]",
+  "device": "cuda",
+  "torch": "2.11.0+cu128"
+}
