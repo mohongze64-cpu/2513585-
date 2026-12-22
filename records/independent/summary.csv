@@ -1,0 +1,9 @@
+degradation,method,psnr_mean,ssim_mean,lpips_mean,lpips_wins
+bicubic,Bicubic,26.711569,0.739561,0.420613,0
+bicubic,ESRGAN,26.446858,0.739731,0.133634,8
+bicubic,BSRGAN,25.364792,0.713368,0.217404,0
+bicubic,Real-ESRGAN,24.2118,0.700778,0.228586,0
+compound,Bicubic,23.82046,0.576858,0.617728,0
+compound,ESRGAN,23.176833,0.54066,0.486917,0
+compound,BSRGAN,23.882493,0.606053,0.292458,5
+compound,Real-ESRGAN,22.490984,0.567434,0.324644,3
